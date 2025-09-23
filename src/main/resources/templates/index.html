@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <form th:action="@{/converter}" method="post">
+        <label> Digite a temperatura</label>
+        <input type="number" placeholder="Digite a sua temperatura aqui" name="celcius" required>
+        <button type="submit">enviar</button>
+    </form>
+<p th:if ="${fahrenheit != null}">a temperatura é de: <strong th:text="${fahrenheit}"></strong></p>
+</body>
+</html>
